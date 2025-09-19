@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties - Homeland Real Estate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Homeland.</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="properties.html" class="active">Properties</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero" style="--hero-image:url('https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1470&q=80')">
+        <div class="container">
+            <h1>Find Properties</h1>
+        </div>
+    </header>
+
+    <section class="content-section">
+        <div class="container">
+            <form id="filterBar" class="filter-bar card">
+                <div class="filters">
+                    <div class="filter">
+                        <label>Listing Type</label>
+                        <select name="type">
+                            <option value="all" selected>All</option>
+                            <option value="condo">Condo</option>
+                            <option value="house">House</option>
+                            <option value="apartment">Apartment</option>
+                        </select>
+                    </div>
+                    <div class="filter">
+                        <label>Status</label>
+                        <select name="status">
+                            <option value="all" selected>All</option>
+                            <option value="sale">For Sale</option>
+                            <option value="rent">For Rent</option>
+                        </select>
+                    </div>
+                    <div class="filter">
+                        <label>City</label>
+                        <select name="city">
+                            <option value="all" selected>All</option>
+                            <option value="los-angeles">Los Angeles</option>
+                            <option value="new-york">New York</option>
+                            <option value="miami">Miami</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary" type="submit">Search</button>
+            </form>
+
+            <div id="propertiesGrid" class="properties-grid">
+                <!-- Listing Cards l1–l12 -->
+                <div class="property-card" data-id="l1" data-type="house" data-status="sale" data-city="los-angeles">
+                    <div class="property-image">
+                        <a href="property.html?id=l1"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80" alt="Listing 1"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l1">871 Crenshaw Blvd</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,620 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$2,250,500</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l2" data-type="condo" data-status="rent" data-city="new-york">
+                    <div class="property-image">
+                        <a href="property.html?id=l2"><img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c52f?auto=format&fit=crop&w=1200&q=80" alt="Listing 2"></a>
+                        <div class="property-tag">For Rent</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l2">825B 5th Avenue</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 980 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$3,600/mo</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l3" data-type="apartment" data-status="sale" data-city="miami">
+                    <div class="property-image">
+                        <a href="property.html?id=l3"><img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1200&q=80" alt="Listing 3"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l3">635 Lucerne Blvd</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Miami, FL</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,450 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$925,500</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l4" data-type="house" data-status="sale" data-city="los-angeles">
+                    <div class="property-image">
+                        <a href="property.html?id=l4"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" alt="Listing 4"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l4">9215 S. Berendo St</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 2,700 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$2,265,500</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l5" data-type="condo" data-status="rent" data-city="new-york">
+                    <div class="property-image">
+                        <a href="property.html?id=l5"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" alt="Listing 5"></a>
+                        <div class="property-tag">For Rent</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l5">871 Crenshaw Blvd</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 620 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$2,050/mo</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l6" data-type="apartment" data-status="sale" data-city="miami">
+                    <div class="property-image">
+                        <a href="property.html?id=l6"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" alt="Listing 6"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l6">635 Lucerne Blvd</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Miami, FL</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,930 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$1,225,500</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l7" data-type="house" data-status="sale" data-city="los-angeles">
+                    <div class="property-image">
+                        <a href="property.html?id=l7"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1200&q=80" alt="Listing 7"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l7">432 Sunset Ave</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 3,200 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$3,295,000</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l8" data-type="condo" data-status="rent" data-city="new-york">
+                    <div class="property-image">
+                        <a href="property.html?id=l8"><img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1200&q=80" alt="Listing 8"></a>
+                        <div class="property-tag">For Rent</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l8">21 W 86th St</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,150 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$4,400/mo</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l9" data-type="apartment" data-status="sale" data-city="miami">
+                    <div class="property-image">
+                        <a href="property.html?id=l9"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80" alt="Listing 9"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l9">120 Ocean Dr</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Miami, FL</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,280 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$845,000</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l10" data-type="house" data-status="sale" data-city="los-angeles">
+                    <div class="property-image">
+                        <a href="property.html?id=l10"><img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1200&q=80" alt="Listing 10"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l10">78 Maplewood Ct</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 2,450 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$1,780,000</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l11" data-type="condo" data-status="rent" data-city="new-york">
+                    <div class="property-image">
+                        <a href="property.html?id=l11"><img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1200&q=80" alt="Listing 11"></a>
+                        <div class="property-tag">For Rent</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l11">245 Park Ave</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 720 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$2,800/mo</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card" data-id="l12" data-type="apartment" data-status="sale" data-city="miami">
+                    <div class="property-image">
+                        <a href="property.html?id=l12"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" alt="Listing 12"></a>
+                        <div class="property-tag">For Sale</div>
+                    </div>
+                    <div class="property-details">
+                        <h3><a href="property.html?id=l12">500 Biscayne Blvd</a></h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Miami, FL</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-vector-square"></i> 1,340 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <p>$910,000</p>
+                            <button class="btn-icon"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <ul id="propPagination" class="pagination" style="margin-top: 24px;">
+                <li><a href="#" data-page="1" class="active">1</a></li>
+                <li><a href="#" data-page="2">2</a></li>
+                <li><a href="#" data-page="3">3</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>RealEstate</h3>
+                    <p>Finding your dream home made easy with our premium real estate services.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Real Estate, New York, USA</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-envelope"></i> info@realestate.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RealEstate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
